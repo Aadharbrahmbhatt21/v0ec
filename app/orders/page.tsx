@@ -30,7 +30,7 @@ export default function OrdersPage() {
       }
 
       try {
-        const response = await fetch("http://localhost:5000/api/orders", {
+        const response = await fetch("https://v0ec-backend.onrender.com/api/orders", {
           headers: { Authorization: `Bearer ${token}` },
         })
 

@@ -46,7 +46,7 @@ export default function AdminDashboard() {
     const fetchData = async (token: string) => {
       try {
         // Fetch products
-        const productsRes = await fetch("http://localhost:5000/api/products")
+        const productsRes = await fetch("https://v0ec-backend.onrender.com/api/products")
         const productsData = await productsRes.json()
         setProducts(productsData || [])
 

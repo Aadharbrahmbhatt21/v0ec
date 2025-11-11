@@ -24,7 +24,7 @@ export default function ProductDetailPage() {
   useEffect(() => {
     const fetchProduct = async () => {
       try {
-        const response = await fetch(`http://localhost:5000/api/products/${productId}`)
+        const response = await fetch(`https://v0ec-backend.onrender.com/api/products/${productId}`)
         if (response.ok) {
           const data = await response.json()
           setProduct(data)

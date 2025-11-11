@@ -64,7 +64,7 @@ export default function CartPage() {
         quantity: item.quantity,
       }))
 
-      const response = await fetch("http://localhost:5000/api/orders", {
+      const response = await fetch("https://v0ec-backend.onrender.com/api/orders", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
